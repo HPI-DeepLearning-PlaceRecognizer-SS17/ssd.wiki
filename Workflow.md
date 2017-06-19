@@ -3,9 +3,7 @@
 Go to `~/flickr-workflow`
 
 1. Download new data with the flickr downloader:
-`bash 00-crawl-data.sh <LABEL> <AMOUNT>`
-
-**This script is not yet implemented**
+`bash 00-crawl-data.sh <LABEL> <AMOUNT>`. **This script is not yet implemented**
 
 2. Annotate all images using the current SSD
 `bash 01-annotate-all.sh <EPOCH>`
