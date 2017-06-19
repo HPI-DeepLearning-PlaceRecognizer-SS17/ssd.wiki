@@ -16,7 +16,7 @@ Go to `~/flickr-workflow`
 
 
 Inbetween, you might want to edit some of the found boundingboxes.
-You can decide whether a bounding box fits with the quick decidr running on http://<SERVER IP>:3010/#!/.
+You can decide whether a bounding box fits with the quick decidr running on http://**SERVER IP**:3010/#!/.
 
 **You might need to recreate the Index before you can start working**
 
