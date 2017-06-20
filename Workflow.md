@@ -1,9 +1,9 @@
 # How to work the flickr workflow
+Go to `~/flickr-workflow` on the server
 
-Go to `~/flickr-workflow`
+If you want to add a new Label...
 
-1. Download new data with the flickr downloader:
-`bash 00-crawl-data.sh <LABEL> <AMOUNT>`. **This script is not yet implemented**
+1. Download initial images from flickr: `bash 00-crawl-data.sh <labelName> <numberOfPages> "<searchTerm>"`. For instance, download 100 images (10 Pages) for the berliner dom with `./00-crawl-data.sh berlinerdom 10 "Berliner Dom"`.
 
 2. Annotate all images using the current SSD
 `bash 01-annotate-all.sh <EPOCH>`
