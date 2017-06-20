@@ -5,7 +5,7 @@ If you want to add a new Label...
 
 1. Download initial images from flickr: `bash 00-crawl-data.sh <labelName> <numberOfPages> "<searchTerm>"`. For instance, download 100 images (10 Pages) for the berliner dom with `./00-crawl-data.sh berlinerdom 10 "Berliner Dom"`.
 
-2. Annotate all images using the current SSD
+2. Annotate all images using the current SSD. If unsure, use epooch 10 to annotate.
 `bash 01-annotate-all.sh <EPOCH>`
 
 3. Prepare Images for SSD
