@@ -16,5 +16,5 @@ If you want to add a new Label...
 `bash ./02-prepare-images.sh`
 
 6. Train the network
-`bash ./03-train-network.sh`
+`bash ./03-train-network.sh` (tested to work in virtualenv `env_anotherTry`)
 
